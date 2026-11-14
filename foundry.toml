@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# Named RPC endpoints. "${SEPOLIA_RPC_URL}" is read from your .env at runtime,
+# so you can type `--rpc-url sepolia` instead of the full URL.
+[rpc_endpoints]
+sepolia = "${SEPOLIA_RPC_URL}"
+
+# Lets `forge script ... --verify` auto-verify the contract on Sepolia Etherscan.
+[etherscan]
+sepolia = { key = "${ETHERSCAN_API_KEY}", chain = 11155111 }
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
